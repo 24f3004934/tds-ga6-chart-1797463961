@@ -1,0 +1,6 @@
+import requests
+import json
+
+# Instructions and extraction script for extracting exact revenue from the interactive chart
+url = 'https://sanand0.github.io/tds-data-chart/'  # Example URL structure or internal assignment chart
+print('Fetching chart data...')
